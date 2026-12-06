@@ -241,7 +241,7 @@ export const addMemberToWorkspaceService = async(workspaceId , memberId , role ,
         }
 
         const isMember = isUserMemberOfWorkspace(workspace , memberId);
-        if(!isMember){
+        if(isMember){
             throw new ClientError({
                 explanation : 'User is already a member of workspace',
                 message : 'User is  already member of workspace',

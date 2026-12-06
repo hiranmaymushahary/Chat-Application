@@ -33,7 +33,7 @@ router.put('/:workspaceId/members' ,
     validate(addMemberToWorkspaceSchema),
     addMemberToWorkspaceController);
 
-router.put('/:workspaceId/channel',
+router.put('/:workspaceId/channels',
     isAuthenticated,
     validate( addChannelToWorkspaceSchema),
     addChannelToWorkspaceController );
